@@ -35,3 +35,13 @@ We believe that every student deserves a quality education tailored to their spe
 </br>
 
 Located at Massabesic High School, Covello's education is committed to making a positive impact on the lives of students with special needs. We strive to create a nurturing and inclusive community where all students feel valued and supported. With our expertise and passion for special education, we are dedicated to helping students thrive academically and socially.
+
+
+![Servies](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/12c88104-e680-4e71-b1f8-26d1d47d6979)
+
+<h1>Hear from Our Satisfied Parents</h1>
+
+
+![rewind](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/67369d4c-f7e2-43dd-a8b2-c122f6bab1ca)
+
+
