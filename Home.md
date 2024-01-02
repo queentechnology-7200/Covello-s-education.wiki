@@ -30,6 +30,7 @@ At Covello's education, we specialize in providing individualized education plan
 </br>
 
 We believe that every student deserves a quality education tailored to their specific requirements. Our teachers work collaboratively with students, parents, and other professionals to create a supportive and inclusive learning environment that fosters growth and success. Through evidence-based strategies and personalized instruction, we empower students to overcome challenges and achieve their educational goals.
+
 <br>
 </br>
 
