@@ -38,3 +38,6 @@ Located at Massabesic High School, Covello's education is committed to making a 
 
 
 ![Servies](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/12c88104-e680-4e71-b1f8-26d1d47d6979)
+ We are always happy to hear from you and answer any questions you may have.
+<p>We hope you enjoyed our website and learned more about us.</p>
+<p>We are a friendly and professional team that can handle any challenge.</p>
