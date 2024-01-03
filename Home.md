@@ -10,12 +10,11 @@ You can <a href="mailto:elissacovello@rsu57.org">Contact Me</a> by using this li
 
 <h1> Let meet the team</h1>
 
--[Melissa Junkins](https://www.facebook.com/photo/?fbid=10224579607018474&set=a.1661866067346) Special ED Teacher
-<br>
-</br>
--[Karen Shirk](https://www.facebook.com/photo?fbid=1347941388942874&set=a.120407065029652) Special ED Teacher
 
--[Nicole Verville](https://www.facebook.com/nicole.verville.5/photos) Special ED Teacher
+![theteam](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/a469984e-447e-4649-a682-b80679214c95)
+
+
+
 
 <h1>Empowering Students with Special Needs to Reach Their Full Potential</h1>
 <br>
