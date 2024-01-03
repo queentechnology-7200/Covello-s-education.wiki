@@ -24,19 +24,10 @@ We try our best to help the students in the classroom to become a better version
 
 Our students regularly practice typing as a way of enhancing their typing skills. These skills include typing faster and clicking the appropriate button when necessary, as well as typing with two hands.
 
-<h1> Graduation pictures</h1>
-
-
-
-
-
 
 ![2](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/e04ad9fc-6474-4123-80d3-0f7455350ed7)
 
+<h1> Graduation pictures</h1>
 
 
-
-![Servies](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/12c88104-e680-4e71-b1f8-26d1d47d6979)
- We are always happy to hear from you and answer any questions you may have.
-<p>We hope you enjoyed our website and learned more about us.</p>
-<p>We are a friendly and professional team that can handle any challenge.</p>
+![2 1](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/5c507f1f-681f-4ded-bcd2-032c2c80a84e)
