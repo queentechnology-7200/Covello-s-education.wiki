@@ -19,6 +19,14 @@ At Covello's Education, we specialize in providing exceptional education service
 
 Located at [ Massabesic High School](https://www.google.com/maps/place/Massabesic+High+School/@43.5364718,-70.7273139,17z/data=!3m1!4b1!4m6!3m5!1s0x4cb2c70988555555:0x3796f416c9d3421b!8m2!3d43.5364718!4d-70.724739!16zL20vMDViazhm?entry=ttu), our team at Covello's Education collaborates closely with parents, school staff, and community resources to provide a comprehensive and supportive educational experience for our students. We strive to create an inclusive and nurturing environment where every student can thrive and reach their full potential.
 
+ Our Members
+
+-[Melissa Junkins](https://www.facebook.com/photo/?fbid=10224579607018474&set=a.1661866067346)
+ The team leader and the master of web development.
+- [Bob]: The co-leader and the expert of mobile development.
+- [Charlie]: The senior developer and the guru of desktop development.
+- [David]: The junior developer and the apprentice of all things.
+
 
 ![open](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/1544a86b-95d2-49c7-8dbc-a73ea4d38bf0)
 
