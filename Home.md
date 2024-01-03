@@ -6,12 +6,17 @@
 
 
 Hi there! My name is Elissa Covello, and I'm a special ED teacher based in Maine. I started this website to put my classroom pictures on it. I've always been passionate about teaching grade level content to students in functional, engaging and meaningful ways, and I've been lucky enough to turn that passion into a career. When I'm not teaching, I love to spend time with my family and organize. I'm a big Elvis fan, a neat freak. I hope you enjoy reading it as much as I enjoy writing it! If you have any questions or just want to say hi, feel free to reach out.
-You can <a href="mailto:elissacovello@rsu57.org">Contact Me</a> by using this link.
+
 
 <h1> Let meet the team</h1>
 
 
 ![theteam](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/a469984e-447e-4649-a682-b80679214c95)
+        <a href="mailto:elissacovello@rsu57.org">Contact Elissa Covello</a>
+        <a href="mailto:melissajunkins@rsu57.org">Contact Melissa  Junkins</a>
+        <a href="mailto:karenshirk@rsu57.org">Contact Karen Shirk</a>
+        <a href="mailto:nicoleverville@rsu57.org">Contact Nicole Verville</a>
+
 
 
 
