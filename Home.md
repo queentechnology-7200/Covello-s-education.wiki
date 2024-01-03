@@ -21,11 +21,9 @@ Located at [ Massabesic High School](https://www.google.com/maps/place/Massabesi
 
  Our Members
 
--[Melissa Junkins](https://www.facebook.com/photo/?fbid=10224579607018474&set=a.1661866067346)
- The team leader and the master of web development.
-- [Bob]: The co-leader and the expert of mobile development.
-- [Charlie]: The senior developer and the guru of desktop development.
-- [David]: The junior developer and the apprentice of all things.
+-[Melissa Junkins](https://www.facebook.com/photo/?fbid=10224579607018474&set=a.1661866067346) Special ED Teacher
+-[Karen Shirk](https://www.facebook.com/photo?fbid=1347941388942874&set=a.120407065029652) Special ED Teacher
+-[Nicole Verville](https://www.facebook.com/nicole.verville.5/photos) Special ED Teacher
 
 
 ![open](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/1544a86b-95d2-49c7-8dbc-a73ea4d38bf0)
