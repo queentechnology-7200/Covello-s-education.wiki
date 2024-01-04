@@ -14,7 +14,7 @@ We believe that every student deserves a quality education tailored to their spe
 <br>
 </br>
 
-Located at [ Massabesic High School](https://www.bing.com/search?pglt=169&q=massabesic+high+school&cvid=bedfeefcbfc249629cb324af3c9b6297&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MgYIARAAGEAyBggCEAAYQDIGCAMQABhAMgYIBBAAGEAyBggFEAAYQDIGCAYQABhAMgYIBxBFGDwyBggIEEUYPNIBCDEwNzZqMGoxqAIAsAIA&FORM=ANNTA1&PC=SCOOBE), Covello's education is committed to making a positive impact on the lives of students with special needs. We strive to create a nurturing and inclusive community where all students feel valued and supported. With our expertise and passion for special education, we are dedicated to helping students thrive academically and socially.
+Located at [ Massabesic High School](https://highschool.rsu57.org/), Covello's education is committed to making a positive impact on the lives of students with special needs. We strive to create a nurturing and inclusive community where all students feel valued and supported. With our expertise and passion for special education, we are dedicated to helping students thrive academically and socially.
 
 <h1>Innovate Method Of Teaching</h1>
 We try our best to help the students in the classroom to become a better version of themselves for when it is time to go out in the real world to either get a job or go off to college or to find a job. We aim to foster their curiosity, creativity, and critical thinking skills, and to prepare them for the challenges and opportunities they will face in the future.
