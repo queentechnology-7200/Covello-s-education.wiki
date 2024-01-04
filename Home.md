@@ -5,7 +5,8 @@
 
 
 
-Hi there! My name is Elissa Covello, and I'm a special ED teacher based in Maine. I started this website to put my classroom pictures on it. I've always been passionate about teaching grade level content to students in functional, engaging and meaningful ways, and I've been lucky enough to turn that passion into a career. When I'm not teaching, I love to spend time with my family and organize. I'm a big Elvis fan, a neat freak. I hope you enjoy reading it as much as I enjoy writing it! If you have any questions or just want to say hi, feel free to reach out.
+Hi there! My name is Elissa Covello, and I'm a special ED teacher based in Maine. I started this website to put my classroom pictures on it. I've always been passionate about teaching grade level content to students in functional, engaging and meaningful ways, and I've been lucky enough to turn that passion into a career. When I'm not teaching, I love to spend time with my family and organize. I'm a big Elvis fan and a neat freak. I hope you enjoy reading it as much as I enjoyed  writing it! If you have any questions or just want to say hi, feel free to reach out.
+
 
 
 <h1> Let meet the team</h1>
