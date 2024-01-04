@@ -1,4 +1,4 @@
-<h1>Tait Gating</h1>
+<h1>Tailgating</h1>
 
 ![tailtgateing](https://github.com/queentechnology-7200/Covello-s-education/assets/155257266/f12ec964-6a37-4e7d-909d-4d8704047c23)
 
